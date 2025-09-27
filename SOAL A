@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+
+int main() {
+    double jarak, waktu; 
+    double v;
+        scanf("%lf", &jarak);
+        scanf("%lf", &waktu);
+     v = jarak/waktu;
+    printf ("%.3lf", v);
+    return 0;
+}
